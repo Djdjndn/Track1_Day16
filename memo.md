@@ -51,3 +51,26 @@ Anxiety – Cản trở chuyển đổi
 Lo AI bỏ sót hoặc đơn giản hóa nội dung; phải tải và sắp xếp nguồn; vẫn cần kiểm tra lại kết quả trước khi sử dụng
 
 
+## §3. Ba dự đoán hướng đi của Gemini Notebook trong 6–12 tháng tới
+
+### Dự đoán 1 *(loại: Mở rộng tính năng)*
+
+- **Dự đoán:** Gemini Notebook sẽ phát triển từ công cụ “hiểu tài liệu” thành **research agent**, có thể tự lập kế hoạch, tìm và đánh giá nguồn, phân tích dữ liệu, sau đó tạo báo cáo, bảng tính hoặc slide hoàn chỉnh.
+- **Lập luận:** §1 cho thấy sản phẩm liên tục mở rộng từ hỏi đáp văn bản sang Audio, Video và nhiều dạng đầu ra. [Bản cập nhật tháng 06/2026](https://blog.google/innovation-and-ai/products/notebooklm/better-research-notebooklm/) đã bổ sung suy luận nâng cao, tìm nguồn, chạy code và tạo nhiều loại file; bước tiếp theo hợp lý là kết nối các khả năng này thành workflow nghiên cứu đầu-cuối.
+
+### Dự đoán 2 *(loại: Mở rộng segment)*
+
+- **Dự đoán:** Google sẽ tăng các tính năng cộng tác như phân quyền theo vai trò, cập nhật nguồn tự động, lịch sử thay đổi và notebook dùng chung, đưa sản phẩm từ công cụ cá nhân thành **knowledge hub cho nhóm, lớp học và doanh nghiệp**.
+- **Lập luận:** §2 cho thấy tệp người dùng đã mở rộng từ nhà nghiên cứu cá nhân sang sinh viên và nhóm làm việc. [NotebookLM Plus](https://blog.google/innovation-and-ai/models-and-research/google-labs/notebooklm-business-tips/) đã có shared notebooks, tùy chỉnh phản hồi và các use case như onboarding; do đó sản phẩm có khả năng tiếp tục phát triển thành trung tâm tri thức nội bộ cho trường học và doanh nghiệp.
+
+### Dự đoán 3 *(loại: Mô hình kiếm tiền)*
+
+- **Dự đoán:** Phiên bản cơ bản sẽ tiếp tục miễn phí để thu hút sinh viên và người dùng phổ thông, trong khi các agent nâng cao, giới hạn lớn, phân tích, bảo mật và cộng tác sẽ nằm trong các gói **Google AI Pro, Ultra hoặc Workspace**.
+- **Lập luận:** §1 cho thấy Google đã đi từ sản phẩm thử nghiệm miễn phí sang NotebookLM Plus rồi đổi tên thành Gemini Notebook. Việc [notebook đồng bộ với Gemini](https://blog.google/innovation-and-ai/products/gemini-app/notebooks-gemini-notebooklm/) và [các gói hiện tại phân tầng giới hạn, chia sẻ và quyền truy cập mô hình](https://support.google.com/gemininotebook/answer/16213268?hl=en) cho thấy Google có xu hướng kiếm tiền bằng **bundle hệ sinh thái** thay vì bán Notebook như một sản phẩm độc lập.
+
+**§4. AI Log**
+
+| Việc | AI làm hay nhóm làm? | Nhóm kiểm chứng/phán đoán lại thế nào? |
+|---|---|---|
+| | | |
+| | | |
