@@ -21,3 +21,33 @@ NotebookLM là sản phẩm AI-native vì AI trực tiếp tạo ra giá trị c
 
 **Vì sao chọn những mốc này:** (2–3 câu — đâu là mốc nhóm đã loại ra và vì sao)
 
+**§2. Tệp user & JTBD**
+
+| | Early adopters | Tệp hiện tại |
+|---|---|---|
+| Đặc điểm | Nghiên cứu sinh, nhà nghiên cứu và người viết chuyên môn tại Mỹ; thường xử lý nhiều PDF, ghi chú và bản ghi phỏng vấn; đã dùng Google Docs, Drive hoặc Zotero| Sinh viên đại học học từ slide, PDF, YouTube và bản ghi bài giảng; thường dùng điện thoại và cần ôn tập trong thời gian ngắn|
+| JTBD chính | Khi nghiên cứu từ nhiều tài liệu, họ cần tổng hợp và đối chiếu thông tin kèm trích dẫn để tìm insight nhanh mà vẫn kiểm chứng được nguồn| Khi cần hiểu hoặc ôn một chủ đề phức tạp, họ muốn chuyển tài liệu thành nội dung dễ hiểu, dễ nhớ và phù hợp với cách học của mình|
+| Trước đó họ làm bằng cách nào |Đọc từng PDF, đánh dấu, ghi chú trong Docs/Notion, quản lý nguồn bằng Zotero và tự lập bảng so sánh | Xem lại slide, nghe lại bài giảng, tự viết tóm tắt hoặc flashcard, tìm video giải thích và hỏi chatbot tổng quát|
+
+**Dịch chuyển tệp:** cột mốc nào ở §1 gây ra sự dịch chuyển? Tại sao?
+
+| Lực | Phân tích |
+|---|---|
+| **Push – Đẩy khỏi cách cũ** | Phải đọc quá nhiều tài liệu; thông tin phân tán; tự tóm tắt mất thời gian; chatbot tổng quát có thể trả lời không bám sát nguồn |
+| **Pull – Kéo sang NotebookLM** | AI làm việc trên nguồn riêng, có trích dẫn; tự tạo podcast, video, mind map và study guide từ cùng một bộ tài liệu |
+| **Habit – Giữ lại cách cũ** | Người dùng đã quen đọc PDF, ghi chú trong Docs/Notion, quản lý nguồn bằng Zotero và hỏi ChatGPT |
+| **Anxiety – Cản trở chuyển đổi** | Lo AI bỏ sót hoặc đơn giản hóa nội dung; phải tải và sắp xếp nguồn; vẫn cần kiểm tra lại kết quả trước khi sử dụng |
+
+**Switching cost (map 4 forces):** điều gì giữ user ở lại? Lực nào đang kéo họ đi / giữ họ lại?
+Lực
+Phân tích
+Push – Đẩy khỏi cách cũ
+Phải đọc quá nhiều tài liệu; thông tin phân tán; tự tóm tắt mất thời gian; chatbot tổng quát có thể trả lời không bám sát nguồn
+Pull – Kéo sang NotebookLM
+AI làm việc trên nguồn riêng, có trích dẫn; tự tạo podcast, video, mind map và study guide từ cùng một bộ tài liệu
+Habit – Giữ lại cách cũ
+Người dùng đã quen đọc PDF, ghi chú trong Docs/Notion, quản lý nguồn bằng Zotero và hỏi ChatGPT
+Anxiety – Cản trở chuyển đổi
+Lo AI bỏ sót hoặc đơn giản hóa nội dung; phải tải và sắp xếp nguồn; vẫn cần kiểm tra lại kết quả trước khi sử dụng
+
+
