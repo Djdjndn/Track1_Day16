@@ -72,5 +72,7 @@ Lo AI bỏ sót hoặc đơn giản hóa nội dung; phải tải và sắp xế
 
 | Việc | AI làm hay nhóm làm? | Nhóm kiểm chứng/phán đoán lại thế nào? |
 |---|---|---|
-| | | |
-| | | |
+| Xây dựng timeline các cập nhật lớn của NotebookLM | AI hỗ trợ tìm và tổng hợp các cột mốc, gợi ý context và nguyên lý sản phẩm; nhóm chọn các mốc quan trọng để đưa vào bài | Nhóm mở lại các bài công bố chính thức của Google, kiểm tra ngày phát hành và tính năng, loại các cập nhật nhỏ hoặc trùng ý |
+| Phân tích tệp người dùng, JTBD và bốn lực chuyển đổi | Nhóm tự phân tích và hoàn thiện nội dung, không sử dụng AI | Nhóm thảo luận dựa trên các tính năng trong timeline và trải nghiệm thực tế, sau đó thống nhất đặc điểm người dùng, JTBD và bốn lực chuyển đổi |
+| Đề xuất ba dự đoán trong 6–12 tháng tới | AI hỗ trợ brainstorm các hướng về tính năng, phân khúc và mô hình kiếm tiền, đồng thời gợi ý cách liên kết với §1 và §2; nhóm lựa chọn và viết kết luận cuối | Nhóm kiểm tra tín hiệu từ các cập nhật và gói sản phẩm hiện tại, đánh giá mức độ hợp lý của từng dự đoán và chỉ giữ các dự đoán có bằng chứng hỗ trợ |
+| Biên tập và trình bày memo | Nhóm tự biên tập, sắp xếp bảng và hoàn thiện cách trình bày, không sử dụng AI | Nhóm đọc chéo toàn bài, kiểm tra liên kết, thuật ngữ và tính nhất quán giữa các phần trước khi nộp |

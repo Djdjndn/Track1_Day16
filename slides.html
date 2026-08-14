@@ -1,0 +1,167 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>NotebookLM — Product Discovery Memo</title>
+  <style>
+    :root { --ink:#17233c; --blue:#4967e8; --cyan:#20b8b0; --paper:#f5f7fb; --muted:#667085; }
+    * { box-sizing:border-box; }
+    body { margin:0; overflow:hidden; font-family:Inter,Segoe UI,Arial,sans-serif; color:var(--ink); background:#111827; }
+    .deck { width:100vw; height:100vh; display:grid; place-items:center; }
+    .slide { display:none; position:relative; width:min(100vw,177.78vh); height:min(56.25vw,100vh); padding:5.2% 6%; overflow:hidden; background:var(--paper); }
+    .slide.active { display:block; }
+    .slide::after { content:""; position:absolute; right:-9%; bottom:-28%; width:38%; aspect-ratio:1; border-radius:50%; background:linear-gradient(135deg,#dce4ff,#d8f6f1); z-index:0; }
+    .slide > * { position:relative; z-index:1; }
+    .eyebrow { color:var(--blue); font-size:1.35vw; font-weight:800; letter-spacing:.08em; text-transform:uppercase; }
+    h1 { margin:1.1% 0 1.2%; max-width:85%; font-size:4.5vw; line-height:1.04; letter-spacing:-.045em; }
+    h2 { margin:.8% 0 2.2%; max-width:86%; font-size:3vw; line-height:1.08; letter-spacing:-.035em; }
+    h3 { margin:0 0 .65em; font-size:1.45vw; }
+    p, li { font-size:1.25vw; line-height:1.45; }
+    .lead { max-width:76%; color:var(--muted); font-size:1.65vw; }
+    .accent { color:var(--blue); }
+    .grid { display:grid; grid-template-columns:repeat(3,1fr); gap:1.4vw; margin-top:2.3%; }
+    .grid.two { grid-template-columns:repeat(2,1fr); }
+    .card { padding:1.35vw; border-top:.32vw solid var(--blue); background:white; box-shadow:0 .6vw 1.8vw rgba(23,35,60,.08); }
+    .card.teal { border-color:var(--cyan); }
+    .card p { margin:.35em 0; }
+    .card ul { margin:.4em 0 0; padding-left:1.2em; }
+    .number { font-size:2.1vw; font-weight:900; color:var(--blue); }
+    .timeline { display:grid; grid-template-columns:repeat(8,1fr); gap:.55vw; margin-top:2.8%; }
+    .event { min-height:8vw; padding:.8vw .65vw; border-top:.32vw solid var(--cyan); background:white; box-shadow:0 .4vw 1.2vw rgba(23,35,60,.07); }
+    .event b { display:block; margin-bottom:.55em; color:var(--blue); font-size:1.05vw; }
+    .event span { font-size:.83vw; line-height:1.25; }
+    .compare { display:grid; grid-template-columns:1fr 1fr; gap:2vw; margin-top:2%; }
+    .persona { padding:1.5vw; background:white; border-left:.4vw solid var(--blue); }
+    .persona:last-child { border-color:var(--cyan); }
+    .persona strong { color:var(--blue); }
+    .rows { display:grid; gap:1vw; margin-top:1.8%; }
+    .row { display:grid; grid-template-columns:14% 27% 27% 1fr; align-items:center; gap:1vw; padding:1vw 1.15vw; background:white; box-shadow:0 .3vw 1vw rgba(23,35,60,.06); }
+    .row .date { color:var(--blue); font-size:1.35vw; font-weight:900; }
+    .row div { font-size:1.08vw; line-height:1.35; }
+    .arrow { color:var(--cyan); font-size:1.8vw !important; font-weight:900; text-align:center; }
+    .prediction { display:grid; grid-template-columns:8% 22% 1fr; gap:1.2vw; align-items:start; margin:.9vw 0; padding:1.05vw 1.2vw; background:white; }
+    .prediction p { margin:.15em 0; font-size:1.02vw; }
+    .quote { margin-top:2.2%; max-width:82%; padding-left:1.2vw; border-left:.35vw solid var(--cyan); font-size:1.55vw; font-weight:700; line-height:1.4; }
+    .members { margin-top:3%; color:var(--muted); font-size:1.2vw; }
+    .footer { position:absolute; left:6%; right:6%; bottom:3.2%; display:flex; justify-content:space-between; color:#7b8497; font-size:.82vw; }
+    .controls { position:fixed; right:18px; bottom:16px; z-index:10; display:flex; gap:8px; }
+    button { border:0; border-radius:999px; padding:9px 13px; color:white; background:rgba(23,35,60,.88); cursor:pointer; }
+    .progress { position:fixed; left:0; bottom:0; z-index:12; height:4px; background:var(--cyan); transition:width .25s; }
+    @media (max-aspect-ratio:4/3) { .slide { transform:scale(.75); } }
+  </style>
+</head>
+<body>
+  <main class="deck">
+    <section class="slide active">
+      <div class="eyebrow">Product Discovery Memo</div>
+      <h1>NotebookLM</h1>
+      <p class="lead">Timeline · User & JTBD · Predictions · AI Log</p>
+      <p class="quote">NotebookLM phát triển từ “AI đọc tài liệu” thành công cụ hiểu tri thức đa nguồn, đa định dạng và đa cách tiếp nhận.</p>
+      <p class="members">Nhóm Default Duck · Giang Minh Phú · Lê Thị Thúy · Trần Thị Kiều Oanh</p>
+      <div class="footer"><span>NotebookLM Product Discovery</span><span>01</span></div>
+    </section>
+
+    <section class="slide">
+      <div class="eyebrow">CP0 — Chọn sản phẩm</div>
+      <h2>NotebookLM thỏa đủ ba tiêu chí để phân tích</h2>
+      <div class="grid">
+        <article class="card"><div class="number">01</div><h3>AI-native</h3><p>AI là trung tâm của trải nghiệm đọc, tổng hợp và tạo nội dung.</p></article>
+        <article class="card teal"><div class="number">02</div><h3>Dữ liệu công khai</h3><p>Có đủ bài công bố và changelog để dựng tối thiểu sáu cột mốc.</p></article>
+        <article class="card"><div class="number">03</div><h3>JTBD rõ</h3><p>Các use case học tập, nghiên cứu và tổng hợp tri thức đủ cụ thể.</p></article>
+      </div>
+      <p class="quote">Nguồn khai phá: Google Blog, changelog, Product Hunt, review cộng đồng và các bài so sánh “why switched”.</p>
+      <div class="footer"><span>Chọn sản phẩm & khai phá nguồn</span><span>02</span></div>
+    </section>
+
+    <section class="slide">
+      <div class="eyebrow">CP1 — Timeline</div>
+      <h2>Mỗi cập nhật mở rộng một lớp của trải nghiệm tri thức</h2>
+      <div class="timeline">
+        <div class="event"><b>07/2023</b><span>AI-first notebook</span></div>
+        <div class="event"><b>12/2023</b><span>Gemini Pro</span></div>
+        <div class="event"><b>06/2024</b><span>Slides, web & citation</span></div>
+        <div class="event"><b>09/2024</b><span>Audio Overviews</span></div>
+        <div class="event"><b>09/2024</b><span>YouTube & audio sources</span></div>
+        <div class="event"><b>12/2024</b><span>Interactive hosts & Plus</span></div>
+        <div class="event"><b>05/2025</b><span>Mobile app</span></div>
+        <div class="event"><b>07/2025</b><span>Video Overviews</span></div>
+      </div>
+      <p class="quote">Từ “AI đọc tài liệu” đến “AI giúp tiếp nhận tri thức đúng nguồn, đúng ngữ cảnh và đúng định dạng”.</p>
+      <div class="footer"><span>Dựng timeline & rút ra nguyên lý</span><span>03</span></div>
+    </section>
+
+    <section class="slide">
+      <div class="eyebrow">CP2 — User & JTBD</div>
+      <h2>Segment dịch chuyển từ người nghiên cứu sang người học đa phương thức</h2>
+      <div class="compare">
+        <article class="persona">
+          <h3>Early adopters</h3>
+          <p><strong>Linh, 23 tuổi</strong> — học viên cao học hoặc nhà nghiên cứu.</p>
+          <p><strong>JTBD:</strong> Hiểu và tổng hợp nhiều tài liệu nhanh hơn nhưng vẫn dựa trên nguồn riêng.</p>
+          <p><strong>Cách cũ:</strong> Đọc PDF → highlight → ghi chú → tự tổng hợp.</p>
+        </article>
+        <article class="persona">
+          <h3>Tệp mở rộng</h3>
+          <p><strong>Minh, 20 tuổi</strong> — sinh viên hoặc người học kiến thức.</p>
+          <p><strong>JTBD:</strong> Hiểu kiến thức trong slide, web, video và audio; có thể nghe khi bận.</p>
+          <p><strong>Cách cũ:</strong> Đọc, xem, nghe và ghi chú trên nhiều công cụ rời rạc.</p>
+        </article>
+      </div>
+      <p class="quote">Pull mạnh nhất: nhiều nguồn → một knowledge base → Q&A/citation → audio/video output.</p>
+      <div class="footer"><span>Tệp người dùng & công việc cần hoàn thành</span><span>04</span></div>
+    </section>
+
+    <section class="slide">
+      <div class="eyebrow">CP2 — Chi tiết chuyển đổi</div>
+      <h2>Ba mốc đã lần lượt xóa rào cản về nguồn, thời gian và định dạng</h2>
+      <div class="rows">
+        <div class="row"><div class="date">06/2024</div><div>Tài liệu rải rác, AI khó kiểm chứng</div><div>Gom nhiều nguồn và truy về nguồn gốc</div><div class="accent"><b>Xóa rào cản nguồn dữ liệu</b></div></div>
+        <div class="row"><div class="date">09/2024</div><div>Phải ngồi đọc hoặc chat trên màn hình</div><div>Biến tài liệu thành podcast để nghe</div><div class="accent"><b>Xóa rào cản thời gian</b></div></div>
+        <div class="row"><div class="date">09/2024</div><div>Video và audio phải xem lại thủ công</div><div>Đưa chúng vào cùng một workflow</div><div class="accent"><b>Xóa rào cản định dạng</b></div></div>
+      </div>
+      <p class="quote">JTBD mở rộng từ “giúp tôi đọc tài liệu” thành “giúp tôi hiểu kiến thức dù nó nằm ở đâu và tôi muốn tiếp nhận theo cách nào”.</p>
+      <div class="footer"><span>Trước → Sau → Sự thay đổi</span><span>05</span></div>
+    </section>
+
+    <section class="slide">
+      <div class="eyebrow">CP3 — Dự đoán 6–12 tháng</div>
+      <h2>NotebookLM sẽ đi sâu hơn vào workflow học tập và làm việc có kiểm chứng</h2>
+      <div class="prediction"><div class="number">01</div><h3>Mở rộng tính năng</h3><div><p><b>Dự đoán:</b> Thêm quiz, study guide và audio/video có thể điều khiển theo mục tiêu.</p><p><b>Cơ sở:</b> Audio và Video Overview cho thấy một knowledge base đang được đóng gói thành nhiều format.</p></div></div>
+      <div class="prediction"><div class="number">02</div><h3>Mở rộng segment</h3><div><p><b>Dự đoán:</b> Nhắm mạnh hơn vào lớp học, nhóm nghiên cứu và team nội bộ.</p><p><b>Cơ sở:</b> Nguồn mở rộng, citation và Plus tạo nền tảng cho cộng tác và quản trị.</p></div></div>
+      <div class="prediction"><div class="number">03</div><h3>Kiếm tiền</h3><div><p><b>Dự đoán:</b> Đẩy mạnh Plus/Workspace với admin, giới hạn cao, bảo mật và quản lý nguồn.</p><p><b>Cơ sở:</b> Professional/team workflow tạo nhu cầu trả phí rõ hơn người dùng cá nhân.</p></div></div>
+      <div class="footer"><span>Ba hướng đi tiếp theo</span><span>06</span></div>
+    </section>
+  </main>
+
+  <div class="controls">
+    <button type="button" onclick="move(-1)" aria-label="Slide trước">←</button>
+    <button type="button" onclick="toggleFull()" aria-label="Toàn màn hình">⛶</button>
+    <button type="button" onclick="move(1)" aria-label="Slide sau">→</button>
+  </div>
+  <div class="progress"></div>
+  <script>
+    const slides = [...document.querySelectorAll('.slide')];
+    const progress = document.querySelector('.progress');
+    let current = 0;
+    function show(index) {
+      current = (index + slides.length) % slides.length;
+      slides.forEach((slide, i) => slide.classList.toggle('active', i === current));
+      progress.style.width = `${((current + 1) / slides.length) * 100}%`;
+    }
+    function move(step) { show(current + step); }
+    function toggleFull() {
+      if (!document.fullscreenElement) document.documentElement.requestFullscreen?.();
+      else document.exitFullscreen?.();
+    }
+    addEventListener('keydown', event => {
+      if (['ArrowRight', 'PageDown', ' '].includes(event.key)) move(1);
+      if (['ArrowLeft', 'PageUp'].includes(event.key)) move(-1);
+      if (event.key.toLowerCase() === 'f') toggleFull();
+      if (event.key === 'Home') show(0);
+      if (event.key === 'End') show(slides.length - 1);
+    });
+    show(0);
+  </script>
+</body>
+</html>
